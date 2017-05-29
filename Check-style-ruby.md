@@ -90,3 +90,4 @@ Các hành vi của RuboCop được điều khiển thông qua tập tin cấu 
 RuboCop sẽ bắt đầu tìm kiếm các tập tin cấu hình trong thư mục mà tập tin được kiểm tra là và tiếp tục con đường của nó đến thư mục gốc.
 
 Link file rubycop.yml tham khoa tại [Đây](https://github.com/dongta195/Framgia-coding-convention/tree/master/rubocop)
+Nguồn tại [Đây](http://rubocop.readthedocs.io/en/latest/)
