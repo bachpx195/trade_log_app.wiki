@@ -9,20 +9,25 @@ Sử dụng Rubocop trong projects giúp chúng ta tiết kiệm thời gian cho
 ## 1. Setup rubocop
 
 Cho vào Gemfile và bundle install
+
 `gem 'rubocop', require: false`
 
 ## 2. Basic Usage
 
 //chạy rubocop không đối số để kiểm tra tất cả các file Ruby ở trong thư mục hiện tại.
+
 `rubocop`
 
 //chạy riêng 1 thư mục
+
 `rubocop app/`
 
 //Chạy riêng 1 file
+
 `rubocop app/models/user.rb`
 
 //hoặc có thể chạy đồng thời các thư mục và các file khác nhau
+
 `rubocop app/models/user.rb app/controllers/ app/views/test/index.rb`
 
 ## 3. Cops
@@ -39,6 +44,7 @@ Hầu hết cops trong RuboCop được gọi là style cop, và để kiểm tr
 Kiểm tra các lỗi có thể xảy ra trong code có thể chạy lint cop như sau:
 
 `rubocop -l`
+
 lựa chọn l/--lintcó thể được dùng cùng với --only để chạy tất cả những lint cop có sẵn cùng với một lựa chọn từ cop khác.
 Disable bất kì lint cop nào đó là một ý tưởng tồi.
 
@@ -47,6 +53,7 @@ Disable bất kì lint cop nào đó là một ý tưởng tồi.
 Đề cập đến những properties của source code, dùng để thống kê, đo lường chẳng hạn như: chiều dài lớp, chiều dài phương thức... Nói chung, Metrics sẽ có 1 tham số cấu hình gọi là Max và sẽ được set cho gía trị cao nhất khi chạy lệnh sau:
 
 `rubocop --auto-gen-config`
+
 Performance
 
 ### Rails
@@ -63,25 +70,31 @@ Hoặc, có thể thêm vào trực tiếp ngay trong file .rubocop.yml ở tron
 
 Bạn có thể thay đổi định dạng output của RuboCop bằng cách chỉ đinh định dạng với lựa chọn `-f/--format`. RuboCop có nhiều định dạng và bạn cũng có thể tùy ý tạo mới định dạng của mình.
 
-`# Định dạng đơn giản đến $stdout.`
+# Định dạng đơn giản đến $stdout.
+
 `$ rubocop --format simple`
 
-`# Định dạng tiến độ mặc định đến file result.txt.`
+# Định dạng tiến độ mặc định đến file result.txt.
+
 `$ rubocop --out result.txt`
 
-`# Both progress and offense count formats to $stdout.`
-`# The offense count formatter outputs only the final summary,`
-`# so you'll mostly see the outputs from the progress formatter,`
-`# and at the end the offense count summary will be outputted.`
+# Both progress and offense count formats to $stdout.
+# The offense count formatter outputs only the final summary,
+# so you'll mostly see the outputs from the progress formatter,
+# and at the end the offense count summary will be outputted.
+
 `$ rubocop --format progress --format offenses`
 
-`# Progress format to $stdout, and JSON format to the file rubocop.json.`
-`$ rubocop --format progress --format json --out rubocop.json`
-`#         ~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~`
-`#                 |               |_______________|`
-`#              $stdout`
+# Progress format to $stdout, and JSON format to the file rubocop.json.
 
-`# Progress format to result.txt, and simple format to $stdout.`
+`$ rubocop --format progress --format json --out rubocop.json`
+
+#         ~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~
+#                 |               |_______________|
+#              $stdout
+
+# Progress format to result.txt, and simple format to $stdout.
+
 `$ rubocop --output result.txt --format simple`
 
 ## 5. Configuration
@@ -90,4 +103,5 @@ Các hành vi của RuboCop được điều khiển thông qua tập tin cấu 
 RuboCop sẽ bắt đầu tìm kiếm các tập tin cấu hình trong thư mục mà tập tin được kiểm tra là và tiếp tục con đường của nó đến thư mục gốc.
 
 Link file rubycop.yml tham khoa tại [Đây](https://github.com/dongta195/Framgia-coding-convention/tree/master/rubocop)
+
 Nguồn tại [Đây](http://rubocop.readthedocs.io/en/latest/)
